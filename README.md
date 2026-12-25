@@ -2,6 +2,9 @@
 
 **IT-Quereinsteiger · Security Research · Homelab · Embedded · lokale KI · Systemanalyse**
 
+> ***Engineering Without Submission.***  
+> `CREATE · CONTROL · CONVERGE · EVOLVE`
+
 Ich bin Yanis Ameseder aus St. Gallen und komme ursprünglich aus dem Strassen- und Tiefbau. Ich habe viele Jahre praktisch, körperlich und organisatorisch gearbeitet, Baustellen geführt, Verantwortung übernommen und gelernt, Probleme direkt an realen Systemen zu lösen. Heute nutze ich genau diese Arbeitsweise für IT, Cybersecurity, Hardware, Automatisierung und lokale KI.
 
 Ich bin kein klassisch ausgebildeter Informatiker. Meine IT-Kompetenz kommt aus eigenen Projekten, Fehlern, Logs, Debugging, Hardwaretests, kaputten Setups, wiederholbarem Aufbau und der Frage:
@@ -21,6 +24,8 @@ Interaktiver Durchgang durch alle Tools und Repos, **ESP32-Web-Flasher** (Firmwa
 ---
 
 ## Über mich
+
+> *Independent systems. Relentless curiosity. Unfinished evolution.*
 
 Ich arbeite interessengetrieben und sehr praxisnah. Mich interessieren Systeme dort, wo mehrere Ebenen zusammenkommen:
 
@@ -48,6 +53,8 @@ Ich zerlege Systeme nicht, um sie kaputtzumachen, sondern um zu verstehen, wie s
 
 ## Haltung
 
+> *What I Cannot Control, I Learn to Understand.*
+
 - Lernen passiert dort, wo es schwierig wird.
 - Logs sind ehrlicher als Vermutungen.
 - Gute Dokumentation ist Teil der Lösung.
@@ -61,6 +68,8 @@ Ich zerlege Systeme nicht, um sie kaputtzumachen, sondern um zu verstehen, wie s
 ---
 
 ## Technische Schwerpunkte
+
+> *Nothing Sacred. Everything Engineered.*
 
 ### Software & Automatisierung
 
@@ -138,6 +147,8 @@ Ich zerlege Systeme nicht, um sie kaputtzumachen, sondern um zu verstehen, wie s
 ---
 
 # Projekte
+
+> *I don't inherit systems. I architect my own.*
 
 ## G4MEOVER Security Suite
 
@@ -243,6 +254,8 @@ Merkmale:
 
 ## Infrastruktur- und Homelab-Projekte
 
+> *Order Is Engineered. Chaos Is Explored.*
+
 ### Proxmox / Homelab
 
 Ich betreibe und dokumentiere eigene Proxmox-Setups mit mehreren VMs, klarer Storage-Trennung und Zugriffskonzepten.
@@ -301,6 +314,8 @@ Repository (Systemdokumentation):
 ---
 
 ## Größere Projekte in Arbeit
+
+> *Engineering the Uncontrollable.*
 
 ### StoneBook
 
@@ -417,6 +432,8 @@ Windows 11 · Debian · Ubuntu · Alpine Linux
 
 ## Forschungsschwerpunkte
 
+> *Curiosity Is the Original Exploit.*
+
 ### USB / Hardware Security
 
 - USB-Descriptor-Verhalten
@@ -474,6 +491,8 @@ Windows 11 · Debian · Ubuntu · Alpine Linux
 
 ## Warum diese Repos existieren
 
+> *Built from Chaos. Governed by Logic.*
+
 Viele meiner Projekte sind nicht entstanden, weil es kein fertiges Tool dafür gibt. Sie sind entstanden, weil ich verstehen will, wie Systeme intern arbeiten.
 
 Ich baue bewusst eigene Versionen von bekannten Werkzeugideen, weil dabei der Lerneffekt entsteht:
@@ -498,6 +517,8 @@ Deshalb sind meine Repos eine Mischung aus:
 
 ## Sicherheit & Ethik
 
+> *Security Through Understanding, Not Illusion.*
+
 Alle Security-Projekte sind für folgende Szenarien gedacht:
 
 - eigene Labore
@@ -514,6 +535,8 @@ Nicht gedacht sind sie für unautorisierte Angriffe, Missbrauch oder Tests gegen
 ---
 
 ## Ausbildung & Perspektive
+
+> *The System Is Never Finished.*
 
 Ich bin IT-Quereinsteiger und baue mein Portfolio sichtbar über reale Projekte auf.
 
@@ -564,3 +587,38 @@ Ich baue, teste, zerlege, dokumentiere und lerne an echten Systemen.
 
 Mein Ziel ist nicht, nur Tools zu benutzen.  
 Mein Ziel ist, Systeme zu verstehen — und daraus bessere Werkzeuge zu bauen.
+
+---
+
+## G4MEOVER18 // Manifesto 001
+
+**THE ARCHITECTURE OF DEFIANCE**
+
+> I do not inherit limitations.  
+> I engineer alternatives.  
+>
+> I do not trust by default.  
+> I verify by design.  
+>
+> I do not surrender control.  
+> I architect independence.  
+>
+> Where others see complexity,  
+> I see systems waiting to converge.  
+>
+> Where others see impossibility,  
+> I see an unimplemented feature.  
+>
+> Chaos is my raw material.  
+> Logic is my instrument.  
+> Curiosity is my instinct.  
+> Sovereignty is my objective.  
+>
+> Nothing is final.  
+> Everything evolves.
+
+**G4MEOVER18** — *Engineered Without Submission.*
+
+---
+
+<p align="center"><em>Curiosity Refuses to Die.</em></p>
